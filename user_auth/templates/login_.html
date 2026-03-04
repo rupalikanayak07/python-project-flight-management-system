@@ -1,0 +1,46 @@
+{% extends 'main.html' %}
+
+{% load static %}
+
+{% block css %}
+<link rel="stylesheet" href="{% static 'user.css' %}">
+{% endblock %}
+
+
+{% block content %}
+
+
+<center>
+    <div class="card login_card">
+        <form action="" method="POST">
+            {% csrf_token %}
+
+            {% if status %}
+            <h1>invalid username or password</h1>
+            {% endif %}
+
+            <div class="text">
+                <h1>Welcome to QuickSky Flights</h1>
+                
+            </div>
+
+
+            <div class="input-field">
+                <input type="text" name="username" id="" placeholder="username">
+
+                <input type="password" name="password" id="" placeholder="password">
+
+                <button type="submit">Log in</button>
+
+
+
+            </div>
+            <a href="{% url 'forgot_pass' %}">forgot password</a>
+
+            <div class="text">
+                <b>New here? <a href="{% url 'register' %}">Create an account</a></b>
+            </div>
+        </form>
+    </div>
+</center>
+{% endblock %}

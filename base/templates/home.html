@@ -1,0 +1,63 @@
+{% extends 'main.html' %}
+
+{% load static %}
+
+{% block css %}
+<link rel="stylesheet" href="{% static 'base.css' %}">
+{% endblock %}
+
+
+{% block content %}
+
+
+<main>
+    <center>
+
+        <div class="search-box">
+            <form action="">
+                <div class="input">
+                    <label for="">from:</label>
+                    <input type="text" name="q" id="" placeholder="enter deparature city">
+
+
+                    <label for=""> to:</label>
+                    <input type="text" name="r" id="" placeholder=" enter destination city">
+                </div>
+
+
+                <button type="submit">search flight</button>
+            </form>
+        </div>
+    </center>
+    <br><br>
+
+    <center>
+        {% for i in data %}
+        <div class="rows">
+            <div class="left-data">
+
+                <h2>{{i.flight_company}}</h2>
+                <p>{{i.flight_name}} | Flight No:{{i.flight_no}}</p>
+
+                <p><b>from:</b>{{i.source}} </p>
+                <p><b>To:</b>{{i.destination}} </p>
+            </div>
+            <div class="right-data">
+                <p><b>Departure: </b>{{i.departure_time}}</p>
+                <p><b>Arrival:</b> {{i.arrival_time}}</p>
+                <p><b>Price:</b> {{i.price}}</p>
+                <button><a href="{% url 'book_now' i.id %}"> book now </a>
+                </button>
+            </div>
+
+
+
+
+        </div>
+        {% endfor %}
+
+
+
+    </center>
+</main>
+{% endblock %}

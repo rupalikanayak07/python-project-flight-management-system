@@ -1,0 +1,88 @@
+{% extends 'main.html' %}
+
+{% load static %}
+
+{% block css %}
+<link rel="stylesheet" href="{% static 'base.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<section id="booknow">
+    <div class="fcard">
+
+
+        <form action="" method="POST">
+            {% csrf_token %}
+
+            <h2>flight details.</h2>
+            <div class="input">
+                <label for="">flight company:</label>
+                <input type="text" name="flight_company" id="" value="{{data.flight_company}}"> <br><br>
+            </div>
+
+
+            <div class="input">
+                <label for="">flight no:</label>
+                <input type="number" name="flight_no" id="" value="{{data.flight_no}}"> <br>
+            </div>
+
+            <div class="input">
+                <label for="">from:</label>
+                <input type="text" name="source" id="" value="{{data.source}}"> <br>
+            </div>
+
+            <div class="input">
+                <label for="">to:</label>
+                <input type="text" name="destination" id="" value="{{data.destination}}"> <br>
+            </div>
+
+
+            <div class="input">
+                <label for="">price:</label>
+                <input type="number" name="price" id="" value="{{data.price}}"> <br>
+            </div>
+
+            <div class="input">
+                <label for="">departure time:</label>
+                <input type="time" name="departure_time" id="" value="{{data.departure_time}}"> <br>
+            </div>
+
+            <div class="input">
+                <label for="">date:</label>
+                <input type="date" name="date" id="" value="{{data.date}}"> <br>
+            </div>
+
+
+            <h2>passenger details</h2>
+
+            <div class="input">
+                <label for="">name:</label>
+                <input type="text" name="name" id=""> <br>
+            </div>
+
+
+            <div class="input">
+                <label for="">adhar no:</label>
+                <input type="number" name="adhar_no" id=""> <br>
+            </div>
+
+            <div class="input">
+                <label for="">age:</label>
+                <input type="number" name="age" id=""> <br>
+            </div>
+
+            <div class="input">
+                <label for="">seat no:</label>
+                <input type="number" name="seat_no" id=""> <br> <br>
+            </div>
+
+            <button type="submit"> book ticket</button>
+        </form>
+    </div>
+</section>
+
+
+
+
+{% endblock %}

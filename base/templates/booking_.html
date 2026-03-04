@@ -1,0 +1,47 @@
+{% extends 'main.html' %}
+
+{% load static %}
+
+{% block css %}
+<link rel="stylesheet" href="{% static 'base.css' %}">
+{% endblock %}
+{% block content %}
+
+
+<center>
+    {% for i in data %}
+    <div class="rows">
+
+
+        <div class="passenger">
+            <h3>passenger name:{{i.user.name}} </h3>
+            <p><b>Adhar: </b>{{i.user.adhar_no}}</p>
+            <p><b>Age:</b>{{i.user.age}} </p>
+            <p><b> seat no:</b> {{i.user.seat_no}}</p>
+
+        </div>
+
+        <div class="flight">
+            <h2>{{i.flight.flight_company}}</h2>
+            <p> {{i.flight.flight_name}} | Flight No:{{i.flight.flight_no}}</p>
+            <p><b>from:</b>{{i.flight.source}} </p>
+            <p><b>To:</b>{{i.flight.destination}} </p>
+        </div>
+
+        <div class="details">
+            <p> <b>Departure time:</b> {{i.flight.departure_time}}</p> 
+           <p> <b>arrival time:</b> {{i.flight.arrival_time}}</p> 
+           <p><b>Date:</b>{{i.flight.date}} </p>
+
+           <p><b>Price:</b>{{i.flight.price}} </p>
+
+        </div>
+
+
+
+
+    </div>
+    {% endfor %}
+</center>
+
+{% endblock %}

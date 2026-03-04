@@ -1,0 +1,40 @@
+{% extends 'main.html' %}
+
+{% load static %}
+
+{% block css %}
+<link rel="stylesheet" href="{% static 'user.css' %}">
+{% endblock %}
+
+{% block content %}
+
+
+<center>
+    <div class="error">
+        {% if status %}
+        <h2> {{status}} </h2>
+        {% endif %}
+    </div>
+
+    <div class="card">
+        <form action="" method="POST">
+            {% csrf_token %}
+
+
+            <h1>Create Account</h1>
+            <input type="text" name="first_name" id="" placeholder="enter first name"> 
+
+            <input type="text" name="last_name" id="" placeholder="enter last name"> 
+
+            <input type="email" name="email" id="" placeholder="email"> 
+
+            <input type="text" name="username" id="" placeholder="username"> 
+
+            <input type="password" name="password" id="" placeholder="password"> 
+
+            <button type="submit">submit</button>
+
+        </form>
+    </div>
+</center>
+{% endblock %}

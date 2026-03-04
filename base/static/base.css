@@ -1,0 +1,172 @@
+main {
+
+    margin-top: 80px;
+
+}
+
+.search-box {
+    height: 150px;
+    width: 500px;
+    background-color: whitesmoke;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+
+
+    label {
+
+        text-transform: capitalize;
+    }
+
+    input {
+        height: 40px;
+        width: 40%;
+        border-radius: 10px;
+        padding-left: 10px;
+        text-transform: capitalize;
+    }
+
+    button {
+        margin-top: 20px;
+        padding: 8px 20px;
+        border-radius: 10px;
+        background-color: rgb(21, 21, 189);
+        color: white;
+        text-transform: capitalize;
+    }
+
+}
+
+.rows {
+    height: 200px;
+    width: 40%;
+    background-color: whitesmoke;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 20px;
+    border-radius: 15px;
+
+    .left-data {
+        h2 {
+            color: rgb(7, 7, 141);
+        }
+
+        text-transform: capitalize;
+        padding-left: 20px;
+        text-align: start;
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+
+
+    }
+
+    .right-data {
+        text-transform: capitalize;
+        padding-right: 20px;
+        text-align: end;
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+
+        button {
+            padding: 10px;
+            border: none;
+            border-radius: 10px;
+            background-color: green;
+
+            a {
+                color: white;
+                text-transform: capitalize;
+                text-decoration: none;
+            }
+        }
+    }
+
+}
+
+
+/* booking page css--->> */
+
+.rows>.passenger,
+.rows>.flight,
+.rows>.details {
+
+    h3 {
+        color: rgb(7, 7, 141);
+    }
+
+    text-transform: capitalize;
+    padding-left: 20px;
+    text-align: start;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.rows>.details {
+    padding-right: 10px;
+}
+
+
+/* book now---->>> */
+
+
+#booknow {
+    height: 90vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 40px;
+}
+.fcard{
+    height: 100%;
+    width: 70%;
+    background-color: whitesmoke;
+    
+    padding-left: 40px;
+  
+    input{
+        height: 35px;
+        width: 200px;
+        padding-left: 20px;
+        text-transform: capitalize;
+        border-radius: 5px;
+        border: none;
+       
+    }
+    label{
+        display: inline-block;
+        text-transform: capitalize;
+        font-size: large;
+        width: 100px;
+        
+       
+    }
+    .input{
+        display: flex;
+        gap: 20px;
+        padding-top: 10px;
+        
+    }
+    h2{
+        font-size: x-large;
+        text-align: start;
+        text-transform: capitalize;
+    }
+    button{
+        padding: 10px 20px;
+        border-radius: 10px;
+        border: none;
+        background-color: green;
+        color: white;
+        font-size: large;
+        margin-left: 150px;
+        margin-top: 20px;
+        }
+   
+}

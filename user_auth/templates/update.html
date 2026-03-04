@@ -1,0 +1,31 @@
+{% extends 'main.html' %}
+
+{% load static %}
+{% block css %}
+<link rel="stylesheet" href="{% static 'user.css' %}">
+{% endblock %}
+
+{% block content %}
+
+
+<center>
+    <div class="update">
+        <form action="" method="POST">
+            {% csrf_token %}
+
+            <input type="text" name="first_name" value="{{data.first_name}}" placeholder="first name"> <br>
+
+            <input type="text" name="last_name" value="{{data.last_name}}" placeholder="last name"> <br>
+
+            <br>
+            <input type="email" name="email" id="" placeholder="email" value="{{data.email}}"> <br>
+
+
+            <button type="submit">submit</button>
+
+            
+            <button> <a href="{% url 'reset_pass'  %}">reset password</a> </button>
+        </form>
+    </div>
+</center>
+{% endblock %}

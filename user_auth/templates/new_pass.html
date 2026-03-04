@@ -1,0 +1,20 @@
+{% extends 'main.html' %}
+
+{% block content %}
+<h1></h1>
+
+<center>
+    {% if error %}
+    <h1> {{error}} </h1>
+    {% endif %}
+    <form action="" method="POST">
+        {% csrf_token %}
+
+        <label for="">new password:</label>
+        <input type="password" name="password" id=""> <br><br>
+
+        <button type="submit">submit</button>
+
+    </form>
+</center>
+{% endblock %}

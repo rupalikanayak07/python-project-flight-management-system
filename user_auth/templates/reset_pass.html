@@ -1,0 +1,27 @@
+{% extends 'main.html' %}
+
+{% block content %}
+<h1>reset password</h1>
+<center>
+    {% if wrong %}
+    <h1>Entered old password is wrong</h1>
+    {% endif %}
+    <form action="" method="POST">
+        {% csrf_token %}
+
+        <label for="">username:</label>
+        <input type="text" value="{{request.user}}" readonly> <br> <br>
+
+
+        {% if newpass %}
+        <label for=""> new password:</label>
+        <input type="password" name="newpass" id=""> <br><br>
+
+        {% else %}
+        <label for="">old password:</label>
+        <input type="password" name="oldpass" id=""> <br><br>
+        {% endif %}
+        <button type="submit">submit</button>
+    </form>
+</center>
+{% endblock %}
